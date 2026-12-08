@@ -1,16 +1,16 @@
-## Hi there 👋
+# Fredline Saint Elus
+Data Science, NLP, RAG & LLM · Île-de-France
 
-<!--
-**fsaintelus/fsaintelus** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Plus de 3 ans d'expérience data dans les télécoms (Digicel) et l'assurance (AXA France) :
+segmentation et A/B tests sur 4,5 M d'abonnés, automatisation du suivi commercial sous Azure Databricks.
 
-Here are some ideas to get you started:
+Projets en NLP et IA générative appliqués à des cas métier : analyse d'avis clients, agent LLM.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projets
+- **[Analyse NLP de 57 000 avis Booking.com](https://github.com/fsaintelus/analyse-avis-booking-hotel-arena)** : spaCy, BERTopic, Sentence-Transformers
+- **Agent IA n8n** : agent LLM qui crée des événements d'agenda et envoie des emails *(bientôt en ligne)*
+
+## Stack
+Python · SQL · PySpark · Azure Databricks · spaCy · Hugging Face · RAG · n8n · Power BI · Git
+
+📫 [LinkedIn](https://www.linkedin.com/in/fredline-saint-elus-926b12188) · [fredlinesaintelus26@gmail.com](mailto:fredlinesaintelus26@gmail.com)
